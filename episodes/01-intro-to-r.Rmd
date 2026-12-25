@@ -78,8 +78,9 @@ PC, while typing <kbd>Option</kbd> + <kbd>\-</kbd> (push <kbd>Option</kbd> at th
 same time as the <kbd>\-</kbd> key) does the same in a Mac.
 
 Objects can be given any name such as `x`, `current_temperature`, or
-`subject_id`. You want your object names to be explicit and not too long. They
-cannot start with a number (`2x` is not valid, but `x2` is). R is case sensitive
+`subject_id`. You want your object names to be explicit and not too long. Prefer names that start with a letter, such as `x2`. Names that start with a
+number or contain spaces need backticks, for example `` `2x` `` or
+`` `survey data` ``. R is case sensitive
 (e.g., `age` is different from `Age`). There are some names that
 cannot be used because they are the names of fundamental objects in R (e.g.,
 `if`, `else`, `for`, see
