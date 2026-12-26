@@ -138,6 +138,15 @@ interviews[c("village","no_membrs","months_lack_food")]
 select(interviews, village:respondent_wall_type)
 ```
 
+To keep all columns except one, put `!` before the column name in `select()`:
+
+```{r, results="hide", purl=FALSE}
+select(interviews, !village)
+```
+
+This returns a data frame without `village`. The original `interviews` data
+frame still contains that column.
+
 To choose rows based on specific criteria, we can use the `filter()` function.
 The argument after the dataframe is the condition we want our final
 dataframe to adhere to (e.g. village name is Chirodzo):
