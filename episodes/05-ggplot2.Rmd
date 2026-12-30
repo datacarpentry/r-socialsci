@@ -45,8 +45,10 @@ source("data/download_data.R")
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
-We start by loading the required package. **`ggplot2`** is also included in the
-**`tidyverse`** package.
+We start by loading the required package. [**`ggplot2`**](https://ggplot2.tidyverse.org/) is also included in the
+**`tidyverse`** package. To explore more plotting options after the workshop, see the
+[**`ggplot2`** package website](https://ggplot2.tidyverse.org/) and the
+[**`ggplot2`** data visualization cheatsheet](https://github.com/rstudio/cheatsheets/blob/main/data-visualization.pdf).
 
 ```{r load-package, message=FALSE, purl=FALSE}
 library(tidyverse)
@@ -729,7 +731,7 @@ using each of those themes. Which do you like best?
 ## Customization
 
 Take a look at the [**`ggplot2`** cheat
-sheet](https://github.com/rstudio/cheatsheets/blob/main/data-visualization-2.1.pdf),
+sheet](https://github.com/rstudio/cheatsheets/blob/main/data-visualization.pdf),
 and think of ways you could improve the plot.
 
 Now, let's change names of axes to something more informative than 'village' and
@@ -817,7 +819,7 @@ percent_items |>
 
 With all of this information in hand, please take another five minutes to
 either improve one of the plots generated in this exercise or create a
-beautiful graph of your own. Use the RStudio [**`ggplot2`** cheat sheet](https://github.com/rstudio/cheatsheets/blob/main/data-visualization-2.1.pdf)
+beautiful graph of your own. Use the RStudio [**`ggplot2`** cheat sheet](https://github.com/rstudio/cheatsheets/blob/main/data-visualization.pdf)
 for inspiration. Here are some ideas:
 
 - See if you can make the bars white with black outline.
