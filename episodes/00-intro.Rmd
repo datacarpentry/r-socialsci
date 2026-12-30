@@ -254,6 +254,24 @@ The Default Layout is:
 - Bottom Right - **Files** and more: see the contents of the project/working
   directory here, like your Script.R file
 
+:::::::::::::::::::::::::::::::::::::::::  callout
+
+## Tip: Disable saving and restoring `.RData`
+
+To support reproducible workflows, we recommend configuring RStudio to start
+every session with a clean workspace:
+
+1. Open **Tools -> Global Options -> General**.
+2. Under **Workspace**, **uncheck** *"Restore `.RData` into workspace at startup"*.
+3. Set *"Save workspace to `.RData` on exit"* to **Never**, then click **OK**.
+
+Saving and automatically reloading `.RData` can silently carry leftover objects
+from earlier sessions into new work, hiding missing code or dependencies in your
+scripts. Starting from a clean environment ensures that your saved scripts
+reproduce your analysis from start to finish.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
 ### Organizing your working directory
 
 Using a consistent folder structure across your projects will help keep things
@@ -357,7 +375,7 @@ selected text will be sent to the console and executed when you press
 <kbd>Ctrl</kbd> + <kbd>Enter</kbd>. If there is information in the console
 you do not need anymore, you can clear it with <kbd>Ctrl</kbd> + <kbd>L</kbd>.
 You can find other keyboard shortcuts in this
-[RStudio cheatsheet about the RStudio IDE](https://raw.githubusercontent.com/rstudio/cheatsheets/main/rstudio-ide.pdf).
+[RStudio cheatsheet about the RStudio IDE](https://github.com/rstudio/cheatsheets/blob/main/rstudio-ide.pdf).
 
 At some point in your analysis, you may want to check the content of a variable
 or the structure of an object without necessarily keeping a record of it in

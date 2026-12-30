@@ -24,9 +24,10 @@ source("data/download_data.R")
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
-**`dplyr`** pairs nicely with **`tidyr`** which enables you to swiftly
+**`dplyr`** pairs nicely with [**`tidyr`**](https://tidyr.tidyverse.org/), which enables you to swiftly
 convert between different data formats (long vs. wide) for plotting and analysis.
-To learn more about **`tidyr`** after the workshop, you may want to check out this
+To learn more about **`tidyr`** after the workshop, you may want to check out the
+[**`tidyr`** package website](https://tidyr.tidyverse.org/) and this
 [handy data tidying with **`tidyr`**
 cheatsheet](https://github.com/rstudio/cheatsheets/blob/main/tidyr.pdf).
 
